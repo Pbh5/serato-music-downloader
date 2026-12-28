@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.mp3
+*.wav
+*.webm
+*.m4a
+*.flac
+*cookies*
+.env*
+*.tsv
+*.crate
